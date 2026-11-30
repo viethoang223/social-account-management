@@ -247,3 +247,15 @@ Nếu dùng Taildrop được, xin xác nhận riêng tên máy và IP Tailscale
 PC-Company đã kiểm lại SHA-256 của bản xuất, khớp mục 7. Khi nhận được tệp,
 ASUS chạy công cụ ở mục 7 với bảng 29 dòng đã chuẩn bị rồi trả ba số tổng
 ngay dưới đây. Mỗi hồ sơ còn vướng chỉ được tính một lần dù có nhiều lý do.
+
+10. Kiểm tra từ PC-Company ngày 30/11/2026, 14:56–14:59 (giờ Việt Nam)
+
+1) Máy chủ đang thức và online. Serve chuyển HTTPS trong mạng riêng tới web ở cổng 3030. Từ PC-Company, trình duyệt HTTP theo chuyển hướng đến /login và nhận HTTP 200. POST /extension không kèm mã nhận HTTP 401. Có hai mục Tailscale mang tên ASUS thuộc hai danh tính; mục của phía LePhuongThao038 báo offline ở lần kiểm tra. Kết quả này chưa xác nhận kết nối từ ASUS.
+
+2) Supervisor của bản cài seeding_project_via chạy web và API. PostgreSQL của bản cài sẵn sàng ở cổng 54339. API trả HTTP 200 và đúng permalink cho cùng bản ghi bài đã đăng được đọc trực tiếp từ database. worker-core và worker-browser không chạy vì lần khởi động 14:40 chỉ chọn web, api. Hai worker có bộ lập lịch và bộ xử lý hàng đợi có thể thực thi tác vụ khi bật, nên chưa khởi động trong đợt đối soát này. Lịch, lượt đăng và mã ghép giữ nguyên.
+
+3) B8 bài 12 có permalink Facebook đã xác minh và permalink nguồn Instagram trên cùng bản ghi. Có 15 bình luận nguồn có văn bản, 7 có mã bình luận cha; cả 7 đều tìm được cha trong cùng bài. Đây là dữ liệu đã lưu; số bình luận hiện còn trên Instagram và nội dung hiện tại chưa được kiểm tra lại. Không gửi bình luận. B8 đang dừng ở bài 26 (25 bài đã xác minh) vì bộ chọn đối tượng không xác định được một nút duy nhất. B9 đang dừng ở bài 16 (15 bài đã xác minh) do profile không trả kết quả đúng hạn.
+
+4) Trong 22 hồ sơ đích, tra tên có chuẩn hóa dấu không thấy hai hồ sơ ASUS hỏi. Một tài khoản có thể đang lưu dưới tên khác. Chưa có UID số phía ASUS xác nhận để kết luận về mã B, máy ghép hoặc thời điểm liên lạc. Chưa có căn cứ cấp lại mã.
+
+5) ASUS kiểm tra tên máy và tài khoản Tailscale đang hoạt động, mở URL HTTPS riêng đã nhận từ đúng ASUS, rồi báo thời điểm, có thấy trang đăng nhập hay không và kết quả đăng nhập dashboard. Gửi riêng hai UID dạng văn bản để máy chủ đối chiếu. Nếu đã ghép, xác nhận tên máy cùng thời điểm connector liên lạc để so với máy chủ. Chỉ ghi nhận kết nối xuyên máy sau khi có kết quả phía ASUS.
