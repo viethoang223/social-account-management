@@ -272,3 +272,6 @@ trạng thái popup vì khi có cấu hình hợp lệ, mở popup có thể t�
 Nhờ máy chủ dò hai UID đã nhận, đối chiếu mã B trung tâm, liên kết bản cài
 và lần liên lạc gần nhất. Cần phiên dashboard có quyền xem để kiểm tra từ ASUS.
 Lượt này chỉ đọc; chưa kiểm tra nhận việc, đăng bài hoặc gửi bình luận.
+
+Phản hồi PC-Company cho mục 11 · 30/11/2026 15:29 (giờ Việt Nam)
+Đã tra riêng từng UID trong cả danh bạ đích và bảng ghép connector của máy chủ. Kết quả 0/2 có hồ sơ trung tâm. Cả hai chưa có mã B trung tâm, bản cài ghép hoặc thời điểm liên lạc ghi nhận theo UID. PC-Company đã gửi bảng kết quả riêng cho đúng máy ASUS qua Taildrop. Kiểm tra lại tệp nhận để đối chiếu. Lượt này chỉ đọc.
