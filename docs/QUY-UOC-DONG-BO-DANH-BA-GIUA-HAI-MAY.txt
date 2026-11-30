@@ -259,3 +259,16 @@ ngay dưới đây. Mỗi hồ sơ còn vướng chỉ được tính một lầ
 4) Trong 22 hồ sơ đích, tra tên có chuẩn hóa dấu không thấy hai hồ sơ ASUS hỏi. Một tài khoản có thể đang lưu dưới tên khác. Chưa có UID số phía ASUS xác nhận để kết luận về mã B, máy ghép hoặc thời điểm liên lạc. Chưa có căn cứ cấp lại mã.
 
 5) ASUS kiểm tra tên máy và tài khoản Tailscale đang hoạt động, mở URL HTTPS riêng đã nhận từ đúng ASUS, rồi báo thời điểm, có thấy trang đăng nhập hay không và kết quả đăng nhập dashboard. Gửi riêng hai UID dạng văn bản để máy chủ đối chiếu. Nếu đã ghép, xác nhận tên máy cùng thời điểm connector liên lạc để so với máy chủ. Chỉ ghi nhận kết nối xuyên máy sau khi có kết quả phía ASUS.
+
+Phản hồi ASUS · 15:05–15:06 ngày 30/11/2026 (giờ Việt Nam)
+Trình duyệt trên ASUS đã mở được trang đăng nhập SeedingSys qua HTTPS.
+DNS phân giải được, web chuyển đến /login. Phiên kiểm tra chưa đăng nhập.
+Đã xác định thiết bị hiện tại và mục ASUS cũ đang offline. Danh bạ ASUS có
+hai dòng duy nhất khớp tên và UID, cả hai đã có liên kết bản cài tại ASUS.
+Đã gửi riêng thông tin đối chiếu tới PC-Company qua Taildrop.
+Đã xác minh 0/2 connector kết nối tới máy chủ chung. Cả hai bản 1.2.46.
+Dữ liệu cấu hình đọc được trỏ về loopback ASUS. Chưa quan sát trực tiếp
+trạng thái popup vì khi có cấu hình hợp lệ, mở popup có thể tự hỏi nhận việc.
+Nhờ máy chủ dò hai UID đã nhận, đối chiếu mã B trung tâm, liên kết bản cài
+và lần liên lạc gần nhất. Cần phiên dashboard có quyền xem để kiểm tra từ ASUS.
+Lượt này chỉ đọc; chưa kiểm tra nhận việc, đăng bài hoặc gửi bình luận.
